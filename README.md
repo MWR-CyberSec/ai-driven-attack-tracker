@@ -10,7 +10,7 @@ The goal is to consolidate scattered, publicly available IOCs into a single, eas
 
 
 ## IP Addresses 
-**File: (ai-driven-framework-ip-addresses.csv)**
+**File: (ai-driven-framework-ip-addresses.txt)**
 
 This file lists IP addresses that have been identified as hosting AI-driven attack frameworks. It is compiled from various publicly available sources and aims to serve as a single, consolidated list.
 
