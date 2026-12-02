@@ -20,6 +20,7 @@ The list is built from public sources, including but not limited to:
 - [ThreatBook ARTEX feed](https://threatbook.io/hubfs/Feeds/ARTEX.txt)
 - [ThreatBook CSAI feed](https://threatbook.io/hubfs/Feeds/CSAI.txt)
 - VirusTotal comments by `drb_ra`
+- [ThreatFox IOC Database](https://threatfox.abuse.ch/)
 
 ## Usage
  
