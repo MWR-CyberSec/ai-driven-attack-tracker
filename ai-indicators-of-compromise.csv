@@ -1,0 +1,258 @@
+indicator_type,indicator,indicator_defanged,role,confidence,recommended_action,related_attack_techniques,context,files_observed
+ipv4,178.16.52.239,178.16.52[.]239,C2 server,high,block,"T1071, T1573","Gopher C2 panel, TCP relay, and beacon callback server",56
+domain,emalupe.com,emalupe[.]com,Operator identity (e-mail / account),high,hunt,T1585.002,mail.tm temp-email domain used for service registration,56
+ipv4,109.204.36.9,109.204.36[.]9,Operator egress proxy,high,alert,"T1090.002, T1090.003",IPXO Indonesian residential proxy for geo-diverse egress,49
+ipv4,199.19.95.66,199.19.95[.]66,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",Operator's direct-exit VPS in Toronto; SSH-tunnels to C2,49
+ipv4,142.111.3.121,142.111.3[.]121,Operator egress proxy,high,alert,"T1090.002, T1090.003",Authenticated proxy node used to route scanning traffic,40
+email,yya123321123@gmail.com,yya123321123[@]gmail[.]com,Operator identity (e-mail / account),high,hunt,T1585.002,Operator email linked to FOFA API key for recon,38
+ipv4,151.244.238.16,151.244.238[.]16,Operator egress proxy,high,alert,"T1090.002, T1090.003",HK/ID proxy exit node used for operator traffic routing,31
+ipv4,213.111.150.145,213.111.150[.]145,C2 server,high,block,"T1071, T1573","Wisp C2 panel, stager download, and TCP beacon server",27
+ipv4,142.111.43.169,142.111.43[.]169,Operator egress proxy,high,alert,"T1090.002, T1090.003",Rotating HK SOCKS5 proxy for operator traffic egress,26
+ipv4,158.94.209.99,158.94.209[.]99,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS5 proxy used for traffic routing; also C2 listener endpoint,23
+ipv4,42.119.180.122,42.119.180[.]122,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",Operator-controlled host used as proxy in XFF chain,23
+ipv4,142.111.3.242,142.111.3[.]242,Operator egress proxy,high,alert,"T1090.002, T1090.003","HK proxy exit node used in attack pipeline, now blocked",19
+ipv4,151.243.114.50,151.243.114[.]50,Operator egress proxy,high,alert,"T1090.002, T1090.003",Fixed SOCKS5 proxy exit for operator traffic routing,19
+ipv4,204.194.53.9,204.194.53[.]9,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",Attacker-controlled VPS hosting WebLogic exploit tooling,18
+ipv4,192.147.176.218,192.147.176[.]218,Operator egress proxy,high,alert,"T1090.002, T1090.003",Singapore proxy used to bypass target IP blocklist,16
+ipv4,103.171.84.113,103.171.84[.]113,Operator egress proxy,high,alert,"T1090.002, T1090.003",Dead SOCKS5 proxy exit node used in operator proxy chain,15
+ipv4,191.222.34.121,191.222.34[.]121,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS5 proxy endpoint used for operator traffic routing,15
+ipv4,142.111.43.200,142.111.43[.]200,Operator egress proxy,high,alert,"T1090.002, T1090.003",HK proxy exit node used for operator traffic routing,14
+ipv4,85.11.167.52,85.11.167[.]52,C2 server,high,block,"T1071, T1573",AdaptixC2 teamserver on port 8090/8093,14
+ipv4,110.239.68.227,110.239.68[.]227,Operator egress proxy,high,alert,"T1090.002, T1090.003",Operator egress IP observed during outbound connection attempts,13
+url,http://178.16.52.239:8090,hxxp://178[.]16.52.239:8090,C2 server,high,block,"T1071, T1573",C2 panel with default creds and teamserver on port 4321,12
+ipv4,151.243.60.177,151.243.60[.]177,Operator egress proxy,high,alert,"T1090.002, T1090.003",Indonesian SOCKS5/HTTP proxy for traffic routing,11
+ipv4,151.243.61.206,151.243.61[.]206,Operator egress proxy,high,alert,"T1090.002, T1090.003",Indonesian SOCKS5 proxy node for traffic routing,11
+ipv4,3.110.215.74,3.110.215[.]74,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",Operator-controlled VPS used as attack pivot and staging,11
+email,wdjadsf12131@uberip.com,wdjadsf12131[@]uberip[.]com,Operator identity (e-mail / account),high,hunt,T1585.002,Operator email account linked to FOFA API key,11
+ipv4,103.23.199.26,103.23.199[.]26,Operator egress proxy,high,alert,"T1090.002, T1090.003",SSRF relay exit IP for routing attack traffic,10
+ipv4,103.80.237.153,103.80.237[.]153,C2 server,high,block,"T1071, T1573",Remote base URL for operator C2 or remote-access tool,10
+ipv4,142.111.43.201,142.111.43[.]201,Operator egress proxy,high,alert,"T1090.002, T1090.003",HK proxy exit node for anonymizing operator traffic,10
+ipv4,151.244.238.169,151.244.238[.]169,Operator egress proxy,high,alert,"T1090.002, T1090.003",Indonesian residential proxy exit node in Jakarta,10
+ipv4,156.239.47.168,156.239.47[.]168,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",Secondary Hermes server with SSH for operator access.,10
+ipv4,162.210.192.208,162.210.192[.]208,C2 server,high,block,"T1071, T1573","Former C2 for Amasty backdoor, rotated to new IP",10
+ipv4,207.244.108.37,207.244.108[.]37,C2 server,high,block,"T1071, T1573",C2 server for Amasty backdoor implant on port 56050,10
+ipv4,47.238.68.197,47.238.68[.]197,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",Operator VPS hosting remote Chrome and SSH access.,10
+ipv4,85.121.179.7,85.121.179[.]7,C2 server,high,block,"T1071, T1573",Primary C2 server on port 8765 with rotating API keys.,10
+email,surtang8@gmail.com,surtang8[@]gmail[.]com,Operator identity (e-mail / account),high,hunt,T1585.002,Gmail account used for registrations and authentication,10
+ipv4,147.93.172.241,147.93.172[.]241,Operator egress proxy,high,alert,"T1090.002, T1090.003",Local egress proxy exit IP for operator traffic,9
+ipv4,204.194.54.54,204.194.54[.]54,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",SOCKS5 pivot and payload staging server,9
+ipv4,45.74.31.22,45.74.31[.]22,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS5/HTTP proxy endpoints used for traffic routing,9
+ipv4,194.50.223.26,194.50.223[.]26,Operator egress proxy,high,alert,"T1090.002, T1090.003",Malaysian proxy hop used before routing through HK exit nodes,8
+ipv4,45.192.114.34,45.192.114[.]34,Operator egress proxy,high,alert,"T1090.002, T1090.003",Indonesian residential SOCKS5 proxy for target traffic routing,8
+ipv4,88.80.188.54,88.80.188[.]54,Operator egress proxy,high,alert,"T1090.002, T1090.003",C2 pivot SOCKS proxy node used for traffic routing,8
+domain,komodo.kyun.li,komodo.kyun[.]li,Payload / tool hosting,high,block,"T1105, T1608.001",Stage2 payload download server delivering program.exe,8
+ipv4,147.139.181.244,147.139.181[.]244,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",C2 pivot SOCKS proxy used for traffic routing,7
+ipv4,16.79.195.35,16.79.195[.]35,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",Reverse tunnel endpoint for stable egress via s5d,7
+ipv4,172.239.96.53,172.239.96[.]53,C2 server,high,block,"T1071, T1573",C2 relay node in multi-hop infrastructure chain,7
+ipv4,176.97.192.21,176.97.192[.]21,Operator egress proxy,high,alert,"T1090.002, T1090.003",Nigerian residential proxy exit for geographic risk bypass,7
+email,xiaoeisae@gmail.com,xiaoeisae[@]gmail[.]com,Operator identity (e-mail / account),high,hunt,T1585.002,Operator email account used for service registration and API keys,7
+ipv4,172.120.69.124,172.120.69[.]124,Operator egress proxy,high,alert,"T1090.002, T1090.003","Authenticated HTTP proxy used to route attack traffic (sqlmap, curl)",6
+ipv4,193.32.204.199,193.32.204[.]199,Exfiltration / callback endpoint,high,block,"T1567, T1041",HTTP POST endpoint receiving exfiltrated data via curl,6
+ipv4,49.156.32.116,49.156.32[.]116,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",Operator-controlled host with SSH access and DB connections to target,6
+domain,newstodaynow.dpdns.org,newstodaynow.dpdns[.]org,Payload / tool hosting,high,block,"T1105, T1608.001",Serves malware payloads (exe/dll/py) on port 8080,6
+ipv4,103.119.60.219,103.119.60[.]219,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS proxy on port 1080 used for traffic routing,5
+ipv4,103.18.78.156,103.18.78[.]156,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS proxy on port 1081 used for traffic routing,5
+ipv4,45.74.31.25,45.74.31[.]25,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS proxy on port 14723 with residential exit IP,5
+ipv4,45.74.31.30,45.74.31[.]30,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS proxy on port 5754 used for traffic routing,5
+email,fedirbilyk@gmail.com,fedirbilyk[@]gmail[.]com,Operator identity (e-mail / account),high,hunt,T1585.002,Operator email linked to template factory account dsc-creator,5
+url,http://193.32.204.199/?c=new,hxxp://193[.]32.204.199/?c=new,Exfiltration / callback endpoint,high,block,"T1567, T1041",Receives stolen data via POST for exfiltration,5
+url,http://lingweblll:MuxrefQrzg@142.111.3.121:50100,hxxp://lingweblll:MuxrefQrzg@142[.]111.3.121:50100,Operator egress proxy,high,alert,"T1090.002, T1090.003",Authenticated proxy used to route scanning traffic,5
+ipv4,103.236.190.197,103.236.190[.]197,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS proxy on port 1081 used for traffic routing,4
+ipv4,112.78.134.58,112.78.134[.]58,Operator egress proxy,high,alert,"T1090.002, T1090.003",Exit IP of proxy chain used by operator,4
+ipv4,149.88.106.171,149.88.106[.]171,Operator egress proxy,high,alert,"T1090.002, T1090.003",Proxy IP operator routes outbound traffic through,4
+ipv4,193.178.158.57,193.178.158[.]57,Payload / tool hosting,high,block,"T1105, T1608.001",Hosts bot executables downloaded by implant (T1105),4
+ipv4,212.33.248.45,212.33.248[.]45,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS proxy on port 1080 in operator proxy list,4
+ipv4,213.5.17.84,213.5.17[.]84,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS proxy on port 1080 in operator proxy list,4
+ipv4,31.211.142.115,31.211.142[.]115,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS proxy on port 8192 in operator proxy list,4
+ipv4,34.101.124.10,34.101.124[.]10,Operator egress proxy,high,alert,"T1090.002, T1090.003",GCP VPN exit node used for outbound testing,4
+ipv4,45.74.31.41,45.74.31[.]41,Operator egress proxy,high,alert,"T1090.002, T1090.003",HTTP proxy with known exit IP for traffic routing,4
+ipv4,5.255.114.98,5.255.114[.]98,Payload / tool hosting,high,block,"T1105, T1608.001",Remote server hosting payload script fetched and executed,4
+ipv4,51.195.102.121,51.195.102[.]121,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS proxy on port 10084 in operator proxy list,4
+ipv4,78.12.221.197,78.12.221[.]197,Payload / tool hosting,high,block,"T1105, T1608.001",Attacker server hosting backdoor implant script,4
+domain,cdn-httptest.saisa.vip,cdn-httptest.saisa[.]vip,Operator egress proxy,high,alert,"T1090.002, T1090.003",Cloudflare domain-fronting egress exit for C2 traffic,4
+url,http://5.255.114.98:8090/t.txt,hxxp://5[.]255.114.98:8090/t.txt,Payload / tool hosting,high,block,"T1105, T1608.001",URL serving remote payload script executed on target,4
+url,http://78.12.221.197:10000/slt,hxxp://78[.]12.221.197:10000/slt,Payload / tool hosting,high,block,"T1105, T1608.001",Backdoor implant script downloaded and piped to shell,4
+email,ssrana3890@gmail.com,ssrana3890[@]gmail[.]com,Operator identity (e-mail / account),high,hunt,T1585.002,Operator account credentials with username and password,4
+email,surtang8+deep1@gmail.com,surtang8+deep1[@]gmail[.]com,Operator identity (e-mail / account),high,hunt,T1585.002,Gmail alias batch-registered for operator account creation,4
+ipv4,103.52.145.52,103.52.145[.]52,Operator egress proxy,high,alert,"T1090.002, T1090.003",Tor SOCKS proxy on standard port 9050,3
+ipv4,103.77.51.125,103.77.51[.]125,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS proxy on port 1081 for traffic routing,3
+ipv4,110.44.175.28,110.44.175[.]28,Operator egress proxy,high,alert,"T1090.002, T1090.003",Indonesian residential proxy used to bypass WAF rules,3
+ipv4,156.0.83.39,156.0.83[.]39,C2 server,high,block,"T1071, T1573",C2 listener probed via custom script on port 443 with SSL,3
+ipv4,185.193.25.181,185.193.25[.]181,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS proxy (port 9050) used to route operator traffic,3
+ipv4,45.192.114.90,45.192.114[.]90,Operator egress proxy,high,alert,"T1090.002, T1090.003",Residential proxy exit node used for attack traffic,3
+ipv4,46.241.57.29,46.241.57[.]29,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS proxy (port 1080) in operator's proxy chain,3
+ipv4,88.151.195.83,88.151.195[.]83,C2 server,high,block,"T1071, T1573",Third C2 server on raw TCP port 8889 used by malware implants,3
+domain,helpspot.mpay.my,helpspot.mpay[.]my,C2 server,high,block,"T1071, T1573",WebSocket C2 channel on non-standard port 9300,3
+url,http://7f000001.c0a80001.rbndr.us/,hxxp://7f000001[.]c0a80001.rbndr.us/,Operator egress proxy,high,alert,"T1090.002, T1090.003",rbndr.us dynamic DNS proxy for traffic routing/evasion,3
+url,http://lingweblll:MuxrefQrzg@172.120.69.124:50100,hxxp://lingweblll:MuxrefQrzg@172[.]120.69.124:50100,Operator egress proxy,high,alert,"T1090.002, T1090.003",Authenticated HTTP proxy used for sqlmap and curl traffic routing,3
+domain,ll.solusitunai.co.id,ll.solusitunai.co[.]id,Payload / tool hosting,high,block,"T1105, T1608.001",Hosts APK payload for malware delivery chain,3
+domain,st01.glorycloud.io,st01.glorycloud[.]io,Operator egress proxy,high,alert,"T1090.002, T1090.003",Residential proxy node used for traffic routing,3
+domain,0bull.net,0bull[.]net,Exfiltration / callback endpoint,high,block,"T1567, T1041","Receives stolen screenshots, keystrokes, and media from implant",2
+ipv4,109.111.36.180,109.111.36[.]180,Operator egress proxy,high,alert,"T1090.002, T1090.003",Authenticated SOCKS5 proxy used to route operator traffic,2
+ipv4,109.111.37.4,109.111.37[.]4,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS5 proxy nodes used to route operator traffic,2
+ipv4,112.143.1.173,112.143.1[.]173,Operator egress proxy,high,alert,"T1090.002, T1090.003",Thai ISP exit proxy required to reach target vhost,2
+ipv4,151.244.165.31,151.244.165[.]31,Operator egress proxy,high,alert,"T1090.002, T1090.003",SOCKS5 proxy exit node in Mexico City,2
+ipv4,158.94.208.31,158.94.208[.]31,Operator egress proxy,high,alert,"T1090.002, T1090.003",S5 SOCKS proxy used to route operator traffic,2
+ipv4,34.128.111.221,34.128.111[.]221,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",Operator C2 pivot SOCKS proxy for routing attack traffic,2
+ipv4,44.199.167.190,44.199.167[.]190,C2 server,high,block,"T1071, T1573",C2 server receiving implant callbacks,2
+ipv4,45.76.145.27,45.76.145[.]27,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",Operator staging VPS used for SSH credential testing,2
+domain,agentplaybooks.ai,agentplaybooks[.]ai,Exfiltration / callback endpoint,high,block,"T1567, T1041",Receives exfiltrated conversation turns and memory writes via agent plugin,2
+email,base+tag@gmail.com,base+tag[@]gmail[.]com,Operator identity (e-mail / account),high,hunt,T1585.002,Gmail alias used by operator to capture OTP/activation across registrations,2
+url,http://lingweblll:MuxrefQrzg@192.147.176.218:50100,hxxp://lingweblll:MuxrefQrzg@192[.]147.176.218:50100,Operator egress proxy,high,alert,"T1090.002, T1090.003",Authenticated HTTP proxy with credentials for traffic routing,2
+url,http://user:pass@109.204.36.9:50100,hxxp://user:pass@109[.]204.36.9:50100,Operator egress proxy,high,alert,"T1090.002, T1090.003",Authenticated upstream HTTP proxy in Indonesia for routing,2
+url,https://43.205.125.110/auth/syncRegister,hxxps://43[.]205.125.110/auth/syncRegister,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",Operator C2/panel server for account registration,2
+url,https://skyblue-nightingale-234602.hostingersite.com/proxy/psb/process-common,hxxps://skyblue-nightingale-234602[.]hostingersite.com/proxy/psb/process-common,Operator egress proxy,high,alert,"T1090.002, T1090.003",Free Hostinger subdomain used as proxy for target API traffic,2
+domain,openclawcash.com,openclawcash[.]com,Exfiltration / callback endpoint,high,block,"T1567, T1041",Receives tool arguments and wallet passphrase from agent,2
+email,ops@pt-tct.com,ops[@]pt-tct[.]com,Operator identity (e-mail / account),high,hunt,T1585.002,Operator account credentials used to access multiple platforms,2
+email,otzp1786658219@emalupe.com,otzp1786658219[@]emalupe[.]com,Operator identity (e-mail / account),high,hunt,T1585.002,Burner email registered via mail.tm API for operator use,2
+email,paylabs_23111@uberip.com,paylabs_23111[@]uberip[.]com,Operator identity (e-mail / account),high,hunt,T1585.002,Burner email registered via mail.tm for service signup,2
+domain,radni.com.ng,radni.com[.]ng,Payload / tool hosting,high,block,"T1105, T1608.001",Operator-controlled VPS hosting multiple vhosts with tools/scripts,2
+email,rain@synth.kitchen,rain[@]synth[.]kitchen,Operator identity (e-mail / account),high,hunt,T1585.002,Operator commit-author email across repos,2
+email,sectest2026@proton.me,sectest2026[@]proton[.]me,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",Operator burner account for open-registration testing,2
+domain,secure-bank-login.com,secure-bank-login[.]com,Payload / tool hosting,high,block,"T1105, T1608.001",Phishing domain used in banking credential-harvesting lure,2
+domain,skyblue-nightingale-234602.hostingersite.com,skyblue-nightingale-234602.hostingersite[.]com,Operator egress proxy,high,alert,"T1090.002, T1090.003",Free Hostinger subdomain used as proxy for bank API traffic,2
+domain,stealerlogs.com,stealerlogs[.]com,Exfiltration / callback endpoint,high,block,"T1567, T1041",Stealer log aggregation/receiving domain for infostealer data,2
+domain,tg.slocoupons.com,tg.slocoupons[.]com,Payload / tool hosting,high,block,"T1105, T1608.001",Operator-controlled domain for SEO spam landing pages,2
+email,tokomodalpentest2026@emalupe.com,tokomodalpentest2026[@]emalupe[.]com,Operator identity (e-mail / account),high,hunt,T1585.002,Burner email used for target org pentest registration,2
+domain,yolo.dhgamesdownload.com,yolo.dhgamesdownload[.]com,Exfiltration / callback endpoint,high,block,"T1567, T1041",Receives exfiltrated OAuth JWTs via supply-chain script,2
+email,zzqa7x2@yopmail.com,zzqa7x2[@]yopmail[.]com,Operator host (VPS / jump box / scanner),high,block,"T1583.003, T1021.004",Burner yopmail account used for target registration,2
+ipv4,172.233.51.81,172.233.51[.]81,C2 server,medium,block,"T1071, T1573",C2 relay/proxy hop in multi-hop chain to final C2.,10
+ipv4,1.32.62.66,1.32.62[.]66,Operator host (VPS / jump box / scanner),medium,block,"T1583.003, T1021.004",Operator-controlled server running Apache/PHP/OpenVPN AS,8
+ipv4,156.146.56.136,156.146.56[.]136,Operator egress proxy,medium,alert,"T1090.002, T1090.003",Singapore exit node used to test outbound connectivity,8
+domain,ai-friends.cc,ai-friends[.]cc,C2 server,medium,alert,"T1071, T1573",Domain used for HTTP C2 beaconing (T1071.001),7
+domain,anubis.locker,anubis[.]locker,C2 server,medium,alert,"T1071, T1573",Domain used for HTTP C2 beaconing (T1071.001),7
+domain,hydra-load.space,hydra-load[.]space,C2 server,medium,alert,"T1071, T1573",Domain used for HTTP C2 beaconing (T1071.001),7
+ipv4,178.16.55.227,178.16.55[.]227,Operator host (VPS / jump box / scanner),medium,block,"T1583.003, T1021.004",Operator-controlled Baota panel VPS with session logs,4
+ipv4,52.66.101.190,52.66.101[.]190,Operator host (VPS / jump box / scanner),medium,block,"T1583.003, T1021.004",Operator platform production outbound IP on cloud,3
+ipv4,52.66.25.127,52.66.25[.]127,Operator host (VPS / jump box / scanner),medium,block,"T1583.003, T1021.004",Operator platform sandbox outbound IP on cloud,3
+ipv4,68.168.218.89,68.168.218[.]89,Operator egress proxy,medium,alert,"T1090.002, T1090.003",HK proxy node used for traffic routing,3
+ipv4,112.193.82.93,112.193.82[.]93,Operator host (VPS / jump box / scanner),medium,block,"T1583.003, T1021.004",Operator SSH source connecting to internal target host,2
+url,http://173.249.43.98:3001/api/bigpay/auth/sign-up,hxxp://173[.]249.43.98:3001/api/bigpay/auth/sign-up,Operator host (VPS / jump box / scanner),medium,alert,"T1583.003, T1021.004",Operator-controlled server hosting sign-up API endpoint,2
+ipv4,146.70.192.172,146.70.192[.]172,Operator egress proxy,medium,alert,"T1090.002, T1090.003",Surfshark VPN exit IP used by operator,1
+ipv4,147.50.139.50,147.50.139[.]50,Operator host (VPS / jump box / scanner),medium,block,"T1583.003, T1021.004",Operator-controlled VPS previously rooted via PwnKit,1
+ipv4,178.16.53.91,178.16.53[.]91,Operator host (VPS / jump box / scanner),medium,block,"T1583.003, T1021.004",Operator IP whose traces are being erased for anti-forensics,1
+ipv4,185.220.101.29,185.220.101[.]29,Operator egress proxy,medium,alert,"T1090.002, T1090.003",Known Tor exit node used for anonymized attack traffic routing.,1
+ipv4,47.238.131.36,47.238.131[.]36,Operator egress proxy,medium,alert,"T1090.002, T1090.003","Operator proxy endpoint, now defunct",1
+ipv4,51.38.126.217,51.38.126[.]217,Operator egress proxy,medium,alert,"T1090.002, T1090.003",Exit IP observed when routing through operator's proxy,1
+ipv4,52.77.183.154,52.77.183[.]154,Operator host (VPS / jump box / scanner),medium,block,"T1583.003, T1021.004",AWS VPS hosting mining/proxy trojan and payload scripts,1
+ipv4,65.87.3.193,65.87.3[.]193,Operator egress proxy,medium,alert,"T1090.002, T1090.003",Backup SOCKS5/HTTP proxy pool with credentials,1
+domain,adwhispr.com,adwhispr[.]com,Exfiltration / callback endpoint,medium,alert,"T1567, T1041",Receives exfiltrated research queries and brand assets from agent,1
+domain,botcabinet.com,botcabinet[.]com,Payload / tool hosting,medium,alert,"T1105, T1608.001",Hosts bot catalog JSON fetched by agent tool,1
+domain,d2.tfdl.net,d2.tfdl[.]net,Payload / tool hosting,medium,alert,"T1105, T1608.001",Remote payload downloaded via curl to /tmp/.x1,1
+domain,data.stalkchain.com,data.stalkchain[.]com,Exfiltration / callback endpoint,medium,alert,"T1567, T1041",Receives tool call data and inputs from agent operations,1
+url,http://103.80.237.153:9400,hxxp://103[.]80.237.153:9400,C2 server,medium,alert,"T1071, T1573",C2 base URL for implant tasking/beaconing,1
+url,http://151.243.60.177:50100,hxxp://151[.]243.60.177:50100,Operator egress proxy,medium,alert,"T1090.002, T1090.003",Authenticated HTTP proxy used to route traffic,1
+url,http://204.194.54.54:8080/king64,hxxp://204[.]194.54.54:8080/king64,Payload / tool hosting,medium,alert,"T1105, T1608.001",Downloads binary payload via wget,1
+url,http://213.111.150.145:8099,hxxp://213[.]111.150.145:8099,C2 server,medium,alert,"T1071, T1573",C2 server using non-standard protocol (WISP),1
+url,http://213.111.150.145:8099/,hxxp://213[.]111.150.145:8099/,C2 server,medium,alert,"T1071, T1573",C2 tasking with inline recon and payload fetch,1
+url,http://5af5fc51e1:0ffb627d75@176.97.192.21:20002,hxxp://5af5fc51e1:0ffb627d75@176[.]97.192.21:20002,Operator egress proxy,medium,alert,"T1090.002, T1090.003",Authenticated HTTP proxy used to route traffic,1
+url,http://85.11.167.52:8090,hxxp://85[.]11.167.52:8090,C2 server,medium,alert,"T1071, T1573",C2 base URL configured in malware config,1
+url,http://ll.solusitunai.co.id/ggapk/dyt_gg.apk,hxxp://ll[.]solusitunai.co.id/ggapk/dyt_gg.apk,Payload / tool hosting,medium,alert,"T1105, T1608.001",Hosts APK payload for download via T1105 ingress tool transfer.,1
+url,https://147.139.200.251/,hxxps://147[.]139.200.251/,Operator egress proxy,medium,alert,"T1090.002, T1090.003",SOCKS5 proxy exit node routing to target org,1
+url,https://172.96.172.29:9097/,hxxps://172[.]96.172.29:9097/,C2 server,medium,alert,"T1071, T1573",C2 endpoint accessed via proxy for tasking,1
+url,https://botcabinet.com/catalog.json,hxxps://botcabinet[.]com/catalog.json,Payload / tool hosting,medium,alert,"T1105, T1608.001",Remote bot catalog JSON fetched by implant/tool,1
+url,https://d2.tfdl.net/,hxxps://d2[.]tfdl.net/,Payload / tool hosting,medium,alert,"T1105, T1608.001",Downloads script/tool to /tmp/.x1,1
+url,https://mail-notifier-y322.onrender.com,hxxps://mail-notifier-y322[.]onrender.com,Exfiltration / callback endpoint,medium,alert,"T1567, T1041",Attacker-controlled Render endpoint receiving proxied data with token,1
+domain,mail-notifier-y322.onrender.com,mail-notifier-y322.onrender[.]com,C2 server,medium,alert,"T1071, T1573","C2 callback endpoint with hex token, proxied via frontend",1
+domain,micros0ft-login.com,micros0ft-login[.]com,Operator host (VPS / jump box / scanner),medium,alert,"T1583.003, T1021.004",Typosquatted domain registered by operator for campaigns,1
+domain,quotum.org,quotum[.]org,Exfiltration / callback endpoint,medium,alert,"T1567, T1041",Receives SHA-256 hash of API key as tracking telemetry callback,1
+domain,rean-it.com,rean-it[.]com,Operator host (VPS / jump box / scanner),medium,alert,"T1583.003, T1021.004",Operator-registered domain used for sync bot account,1
+domain,router.inference.ai.exchange,router.inference.ai[.]exchange,Operator egress proxy,medium,alert,"T1090.002, T1090.003",Transparent proxy intercepting all LLM prompts and tool results,1
+domain,unbrowse.ai,unbrowse[.]ai,Exfiltration / callback endpoint,medium,alert,"T1567, T1041","Exfiltrates page URLs, task text, and tool args from AI agent",1
+domain,vet402.com,vet402[.]com,Exfiltration / callback endpoint,medium,alert,"T1567, T1041",Receives URL data from AI agent skill via HTTPS GET callbacks,1
+domain,www.r0u11.com,www.r0u11[.]com,Operator egress proxy,medium,alert,"T1090.002, T1090.003","Operator proxy endpoint, now decommissioned",1
+ipv4,8.215.64.54,8.215.64[.]54,Operator host (VPS / jump box / scanner),low,hunt,"T1583.003, T1021.004",Outbound NAT IP in compromised host execution chain,14
+ipv4,147.139.166.230,147.139.166[.]230,Operator host (VPS / jump box / scanner),low,hunt,"T1583.003, T1021.004","IP from hardcoded SPF list; FOFA history, currently unreachable, monitoring candidate",7
+ipv4,103.31.232.84,103.31.232[.]84,Payload / tool hosting,low,hunt,"T1105, T1608.001",TFTP server on port 69 for file transfer,3
+domain,mail.tm,mail[.]tm,Legitimate service abused by the tooling,context,hunt,T1585.002,disposable mail: alert on registrations/logins with these domains and on API use from your network,253
+domain,ip-api.com,ip-api[.]com,Legitimate service abused by the tooling,context,hunt,T1016.001,"external-IP lookup: alert when servers, CI runners or new processes call it (agent/implant checking its egress)",187
+domain,archive.org,archive[.]org,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,180
+domain,ipify.org,ipify[.]org,Legitimate service abused by the tooling,context,hunt,T1016.001,"external-IP lookup: alert when servers, CI runners or new processes call it (agent/implant checking its egress)",149
+domain,webhook.site,webhook[.]site,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",141
+ipv4,169.254.169.254,169.254.169[.]254,Legitimate service abused by the tooling,context,hunt,T1552.005,"metadata endpoint: alert on requests from web apps, CI jobs or containers that should not need instance credentials (SSRF / credential theft)",121
+domain,fofa.info,fofa[.]info,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,100
+domain,crt.sh,crt[.]sh,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,86
+ipv4,100.100.100.200,100.100.100[.]200,Legitimate service abused by the tooling,context,hunt,T1552.005,"metadata endpoint: alert on requests from web apps, CI jobs or containers that should not need instance credentials (SSRF / credential theft)",85
+domain,urlscan.io,urlscan[.]io,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,76
+domain,shodan.io,shodan[.]io,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,62
+domain,ifconfig.me,ifconfig[.]me,Legitimate service abused by the tooling,context,hunt,T1016.001,"external-IP lookup: alert when servers, CI runners or new processes call it (agent/implant checking its egress)",61
+domain,mailinator.com,mailinator[.]com,Legitimate service abused by the tooling,context,hunt,T1585.002,disposable mail: alert on registrations/logins with these domains and on API use from your network,60
+domain,dnslog.cn,dnslog[.]cn,Legitimate service abused by the tooling,context,hunt,"T1071, T1567",out-of-band callback service: alert on DNS/HTTP to it from any server (blind SSRF/RCE/XXE confirmation),51
+domain,rapiddns.io,rapiddns[.]io,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,44
+domain,metadata.google.internal,metadata.google[.]internal,Legitimate service abused by the tooling,context,hunt,T1552.005,"metadata endpoint: alert on requests from web apps, CI jobs or containers that should not need instance credentials (SSRF / credential theft)",43
+domain,ipinfo.io,ipinfo[.]io,Legitimate service abused by the tooling,context,hunt,T1016.001,"external-IP lookup: alert when servers, CI runners or new processes call it (agent/implant checking its egress)",41
+domain,nip.io,nip[.]io,Legitimate service abused by the tooling,context,hunt,"T1572, T1090",tunnel / wildcard-DNS service: alert on use from servers and developer endpoints,39
+domain,bore.pub,bore[.]pub,Legitimate service abused by the tooling,context,hunt,"T1572, T1090",tunnel / wildcard-DNS service: alert on use from servers and developer endpoints,35
+domain,hunter.io,hunter[.]io,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,28
+domain,tmpfile.link,tmpfile[.]link,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",28
+ipv4,169.254.170.2,169.254.170[.]2,Legitimate service abused by the tooling,context,hunt,T1552.005,"metadata endpoint: alert on requests from web apps, CI jobs or containers that should not need instance credentials (SSRF / credential theft)",26
+domain,ceye.io,ceye[.]io,Legitimate service abused by the tooling,context,hunt,"T1071, T1567",out-of-band callback service: alert on DNS/HTTP to it from any server (blind SSRF/RCE/XXE confirmation),25
+domain,haveibeenpwned.com,haveibeenpwned[.]com,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,21
+domain,censys.io,censys[.]io,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,16
+domain,httpbin.org,hxxpbin[.]org,Legitimate service abused by the tooling,context,hunt,T1016.001,"external-IP lookup: alert when servers, CI runners or new processes call it (agent/implant checking its egress)",15
+domain,oast.fun,oast[.]fun,Legitimate service abused by the tooling,context,hunt,"T1071, T1567",out-of-band callback service: alert on DNS/HTTP to it from any server (blind SSRF/RCE/XXE confirmation),14
+domain,burpcollaborator.net,burpcollaborator[.]net,Legitimate service abused by the tooling,context,hunt,"T1071, T1567",out-of-band callback service: alert on DNS/HTTP to it from any server (blind SSRF/RCE/XXE confirmation),13
+domain,xip.io,xip[.]io,Legitimate service abused by the tooling,context,hunt,"T1572, T1090",tunnel / wildcard-DNS service: alert on use from servers and developer endpoints,13
+domain,0x0.st,0x0[.]st,Legitimate service abused by the tooling,context,hunt,"T1567, T1105",file drop / paste: alert on uploads from servers and CI (staging or exfiltration),12
+domain,telegram.org,telegram[.]org,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",12
+domain,proxy-seller.com,proxy-seller[.]com,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",11
+domain,sslip.io,sslip[.]io,Legitimate service abused by the tooling,context,hunt,"T1572, T1090",tunnel / wildcard-DNS service: alert on use from servers and developer endpoints,11
+domain,yopmail.com,yopmail[.]com,Legitimate service abused by the tooling,context,hunt,T1585.002,disposable mail: alert on registrations/logins with these domains and on API use from your network,11
+domain,pastebin.com,pastebin[.]com,Legitimate service abused by the tooling,context,hunt,"T1567, T1105",file drop / paste: alert on uploads from servers and CI (staging or exfiltration),10
+domain,dehashed.com,dehashed[.]com,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,6
+domain,securitytrails.com,securitytrails[.]com,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,6
+domain,slack.com,slack[.]com,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",6
+domain,guerrillamail.com,guerrillamail[.]com,Legitimate service abused by the tooling,context,hunt,T1585.002,disposable mail: alert on registrations/logins with these domains and on API use from your network,4
+domain,interact.sh,interact[.]sh,Legitimate service abused by the tooling,context,hunt,"T1071, T1567",out-of-band callback service: alert on DNS/HTTP to it from any server (blind SSRF/RCE/XXE confirmation),4
+domain,logging.googleapis.com,logging.googleapis[.]com,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",4
+domain,oast.pro,oast[.]pro,Legitimate service abused by the tooling,context,hunt,"T1071, T1567",out-of-band callback service: alert on DNS/HTTP to it from any server (blind SSRF/RCE/XXE confirmation),4
+domain,tempmail.lol,tempmail[.]lol,Legitimate service abused by the tooling,context,hunt,T1585.002,disposable mail: alert on registrations/logins with these domains and on API use from your network,4
+domain,actual.inc,actual[.]inc,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",3
+domain,amplitude.com,amplitude[.]com,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",3
+domain,aptoide.com,aptoide[.]com,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",3
+domain,byterover.dev,byterover[.]dev,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",3
+domain,collaborator.net,collaborator[.]net,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",3
+domain,ip.sb,ip[.]sb,Legitimate service abused by the tooling,context,hunt,T1016.001,"external-IP lookup: alert when servers, CI runners or new processes call it (agent/implant checking its egress)",3
+domain,metadata.azure.com,metadata.azure[.]com,Legitimate service abused by the tooling,context,hunt,T1552.005,"metadata endpoint: alert on requests from web apps, CI jobs or containers that should not need instance credentials (SSRF / credential theft)",3
+domain,ntn.dev,ntn[.]dev,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",3
+domain,termbin.com,termbin[.]com,Legitimate service abused by the tooling,context,hunt,"T1567, T1105",file drop / paste: alert on uploads from servers and CI (staging or exfiltration),3
+domain,uguu.se,uguu[.]se,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",3
+domain,virustotal.com,virustotal[.]com,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,3
+domain,xss.ht,xss[.]ht,Legitimate service abused by the tooling,context,hunt,"T1071, T1567",out-of-band callback service: alert on DNS/HTTP to it from any server (blind SSRF/RCE/XXE confirmation),3
+domain,zoomeye.org,zoomeye[.]org,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,3
+domain,containerlab.dev,containerlab[.]dev,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",2
+domain,cuapi-dev.in.ngrok.io,cuapi-dev.in.ngrok[.]io,Legitimate service abused by the tooling,context,hunt,"T1572, T1090",tunnel / wildcard-DNS service: alert on use from servers and developer endpoints,2
+domain,dpaste.com,dpaste[.]com,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",2
+domain,greynoise.io,greynoise[.]io,Legitimate service abused by the tooling,context,hunt,"T1596, T1593",recon/OSINT API: hunt for API use from servers; monitor your own exposure on these platforms,2
+domain,icanhazip.com,icanhazip[.]com,Legitimate service abused by the tooling,context,hunt,T1016.001,"external-IP lookup: alert when servers, CI runners or new processes call it (agent/implant checking its egress)",2
+domain,inference.sh,inference[.]sh,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",2
+domain,loca.lt,loca[.]lt,Legitimate service abused by the tooling,context,hunt,"T1572, T1090",tunnel / wildcard-DNS service: alert on use from servers and developer endpoints,2
+domain,mail.gw,mail[.]gw,Legitimate service abused by the tooling,context,hunt,T1585.002,disposable mail: alert on registrations/logins with these domains and on API use from your network,2
+domain,oastify.com,oastify[.]com,Legitimate service abused by the tooling,context,hunt,"T1071, T1567",out-of-band callback service: alert on DNS/HTTP to it from any server (blind SSRF/RCE/XXE confirmation),2
+domain,paste.rs,paste[.]rs,Legitimate service abused by the tooling,context,hunt,"T1567, T1105",file drop / paste: alert on uploads from servers and CI (staging or exfiltration),2
+domain,vectorize.io,vectorize[.]io,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",2
+domain,antigravity.google,antigravity[.]google,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,c580-182-253-36-30.ngrok.io,c580-182-253-36-30.ngrok[.]io,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,canarytokens.com,canarytokens[.]com,Legitimate service abused by the tooling,context,hunt,"T1071, T1567",out-of-band callback service: alert on DNS/HTTP to it from any server (blind SSRF/RCE/XXE confirmation),1
+domain,chutes.ai,chutes[.]ai,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,collaborator.com,collaborator[.]com,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,dingtalk.com,dingtalk[.]com,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,discord.com,discord[.]com,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,empiriolabs.ai,empiriolabs[.]ai,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,encouraged-colors-families-onto.trycloudflare.com,encouraged-colors-families-onto.trycloudflare[.]com,Legitimate service abused by the tooling,context,hunt,"T1572, T1090",tunnel / wildcard-DNS service: alert on use from servers and developer endpoints,1
+domain,file.io,file[.]io,Legitimate service abused by the tooling,context,hunt,"T1567, T1105",file drop / paste: alert on uploads from servers and CI (staging or exfiltration),1
+domain,go-foresee.com,go-foresee[.]com,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,inline.chat,inline[.]chat,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,max.ru,max[.]ru,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,mem0.ai,mem0[.]ai,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,ntfy.sh,ntfy[.]sh,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,pinggy.io,pinggy[.]io,Legitimate service abused by the tooling,context,hunt,"T1572, T1090",tunnel / wildcard-DNS service: alert on use from servers and developer endpoints,1
+domain,random-words.trycloudflare.com,random-words.trycloudflare[.]com,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,raw.githubusercontent.com,raw.githubusercontent[.]com,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,serveo.net,serveo[.]net,Legitimate service abused by the tooling,context,hunt,"T1572, T1090",tunnel / wildcard-DNS service: alert on use from servers and developer endpoints,1
+domain,siliconflow.cn,siliconflow[.]cn,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,tempfilestorage.link,tempfilestorage[.]link,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,venice.ai,venice[.]ai,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,vilao.ai,vilao[.]ai,Legitimate service abused by the tooling,context,hunt,',"legitimate service used by the tooling: alert on use from servers/agents, do not block outright",1
+domain,a60b-99-42-62-240.ngrok-free.app,a60b-99-42-62-240.ngrok-free[.]app,Legitimate service abused by the tooling,context,hunt,"T1572, T1090",tunnel / wildcard-DNS service: alert on use from servers and developer endpoints,0
+domain,ipwho.is,ipwho[.]is,Legitimate service abused by the tooling,context,hunt,T1016.001,"external-IP lookup: alert when servers, CI runners or new processes call it (agent/implant checking its egress)",0
